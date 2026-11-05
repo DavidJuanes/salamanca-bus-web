@@ -1,5 +1,5 @@
 locale: es_ES
-tagline: Tiempos de llegada del autobús urbano
+tagline: Rutas y tiempos de llegada del autobús urbano
 home: /
 skip: Saltar al contenido
 
@@ -17,8 +17,8 @@ play:
 
 hero:
   eyebrow: Autobuses urbanos de Salamanca
-  title: ¿Cuánto le falta a tu bus?
-  lead: Tiempos de llegada en tiempo real de tus paradas favoritas y de las que tienes más cerca.
+  title: Dinos adónde vas y te decimos qué bus coger
+  lead: Calcula tu ruta en autobús por Salamanca y déjate guiar paso a paso, con los tiempos en tiempo real de cada parada.
   note: Gratis · Sin registro · Android 8 o superior
   board_label: Panel de parada de ejemplo con las próximas llegadas a Gran Vía, 38
   board_stop: PARADA 222 · GRAN VÍA, 38

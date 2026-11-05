@@ -5,7 +5,7 @@ ref: privacy
 permalink: /en/privacy/
 title: Privacy policy
 description: What data the Salamanca Bus app handles, why, and how to exercise your rights.
-updated: 2026-10-25
+updated: 2026-11-05
 locale: en_GB
 ---
 
@@ -14,7 +14,7 @@ This policy explains what data the **Salamanca Bus** app for Android (`salamanca
 ## Summary
 
 - There are no accounts or sign-ups: the app doesn't know who you are.
-- Your location, favourites and settings stay on your phone.
+- Your location, routes, favourites and settings stay on your phone. Routes are calculated on your phone.
 - The app sends crash reports to Google (Firebase Crashlytics) and shows Google AdMob ads, which use device identifiers. In the European Economic Area, the UK and Switzerland we ask for your consent before personalising ads.
 - We don't sell personal data.
 
@@ -26,15 +26,30 @@ David González Juanes, the app's developer, based in Spain. Contact: [{{ site.c
 
 ### Location
 
-If you grant location permission (approximate or precise), the app uses it to sort stops by distance, centre the maps and point the compass towards the stop. **Your location is processed only on your phone**: the app doesn't send it to any server or store it. The permission is optional: without it, the app uses Plaza Mayor as the starting point. You can revoke it at any time in Android settings.
+If you grant location permission (approximate or precise), the app uses it to sort stops by distance, centre the maps, point the compass towards the stop and, if you ask for a route or trip guidance, work out the journey from where you are. **Your location is processed only on your phone**: the app doesn't send it to any server or store it. The permission is optional, except for trip guidance (see below): without it, the app uses Plaza Mayor as the starting point and routes are calculated from another origin you choose. You can revoke it at any time in Android settings.
 
 ### Favourites and settings
 
-Your favourite stops, their names, their order and your preferences (arrival time format, theme and language) are stored on your phone. If Android backup is turned on, the system may include them in your Google backup, encrypted and under your account; we have no access to it.
+Your favourite stops, their names, their order and your preferences (arrival time format, theme, language and trip voice) are stored on your phone. If Android backup is turned on, the system may include them in your Google backup, encrypted and under your account; we have no access to it.
+
+### Routes: Home, Work and recent destinations
+
+The *Ruta* tab works out on your phone which bus to take. The places you save (*Home* and *Work*) and your recent destinations are stored only on your phone and are **excluded from Android backup**: they never leave the device. You can delete them from the app, and they disappear when you uninstall it or clear its data. The origin and destination you choose are not sent to any server of ours or used for analytics.
 
 ### Arrival times
 
-To show the next arrivals, the app asks Salamanca de Transportes' information service for the times at the stop you're looking at. The request only carries the stop number. As with any internet connection, that server receives the IP address it comes from. That service doesn't support encrypted connections, so the request travels unencrypted; it contains no personal data.
+To show the next arrivals, the app asks Salamanca de Transportes' information service for the times at the stop you're looking at. The request only carries the stop number. When working out a route, the app asks for the times at several stops near the origin and the destination, also with just their numbers: the service doesn't receive your location, your origin or your destination. As with any internet connection, that server receives the IP address it comes from. That service doesn't support encrypted connections, so the request travels unencrypted; it contains no personal data.
+
+### Trip guidance
+
+If you start trip guidance, the app goes with you during the journey and works with the screen off. To do so it:
+
+- uses your **precise location** while the trip lasts, through a foreground service that you will always see as a persistent notification showing the current step; it doesn't use location in the background when there is no trip under way, and that location is processed only on your phone, like the rest;
+- shows **notifications**, which you need to allow so you can see the step with your phone put away;
+- uses **vibration** to alert you when you reach your stop or if you miss the bus;
+- can read the alerts aloud with your phone's Android speech engine (you can mute it from the trip screen).
+
+Guidance only starts when you ask for it, ends when you arrive or when you tap *Finish*, and can't be used without precise location or notifications. The route you travel is not stored.
 
 ### Maps
 

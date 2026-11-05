@@ -1,5 +1,5 @@
 locale: en_GB
-tagline: Real-time city bus arrivals
+tagline: Routes and real-time city bus arrivals
 home: /en/
 skip: Skip to content
 
@@ -17,8 +17,8 @@ play:
 
 hero:
   eyebrow: Salamanca city buses
-  title: When's your bus coming?
-  lead: Real-time arrivals at your favourite stops and the ones closest to you.
+  title: Tell us where you're going and we'll tell you which bus to take
+  lead: Plan your bus trip in Salamanca and get guided step by step, with real-time arrivals at every stop.
   note: Free · No sign-up · Android 8 or later
   board_label: Example stop display with the next arrivals at Gran Vía, 38
   board_stop: STOP 222 · GRAN VÍA, 38
