@@ -5,7 +5,7 @@ ref: privacy
 permalink: /privacidad/
 title: Política de privacidad
 description: Qué datos trata la app Salamanca Bus, para qué y cómo ejercer tus derechos.
-updated: 2026-11-18
+updated: 2026-12-16
 locale: es_ES
 ---
 
@@ -15,6 +15,7 @@ Esta política explica qué datos trata la app **Salamanca Bus** para Android (`
 
 - No hay cuentas ni registros: la app no sabe quién eres.
 - Tu ubicación, tus rutas, tus favoritas y tus ajustes se quedan en tu móvil. Las rutas se calculan en el móvil.
+- Lo que escribes para buscar una dirección va a un servidor nuestro, que te devuelve las sugerencias y no lo guarda.
 - La app envía informes de fallos a Google (Firebase Crashlytics), mide qué pantallas, líneas y paradas se usan con Google Analytics para Firebase (sin tu ubicación) y muestra anuncios de Google AdMob, que usan identificadores del dispositivo. En el Espacio Económico Europeo, Reino Unido y Suiza te pedimos el consentimiento antes de personalizar los anuncios y de medir el uso.
 - No vendemos datos personales.
 
@@ -35,6 +36,10 @@ Las paradas favoritas, sus nombres, su orden y tus preferencias (formato de los 
 ### Rutas: Casa, Trabajo y destinos recientes
 
 La pestaña *Ruta* calcula en tu móvil qué autobús coger. Los lugares que guardas (*Casa* y *Trabajo*) y tus destinos recientes se guardan solo en el móvil y **se excluyen de la copia de seguridad de Android**: no salen del dispositivo. Puedes borrarlos desde la propia app, y desaparecen al desinstalarla o borrar sus datos. El origen y el destino que eliges no se envían a ningún servidor nuestro ni se usan para analítica.
+
+### Búsqueda de direcciones
+
+Al escribir en el buscador de origen o destino, la app sugiere también calles, portales y sitios. Para ello envía a un servidor nuestro (`geo.davidjuanes.dev`) **lo que escribes**, el centro de la ciudad y el idioma de la app; **no envía tu ubicación**. El servidor busca en los datos de [OpenStreetMap](https://www.openstreetmap.org/copyright) y responde con las sugerencias. No guarda lo que buscas ni lleva un registro de las búsquedas. Le llegan a través de Cloudflare, que como cualquier conexión a internet ve la dirección IP desde la que se hacen y la trata por seguridad. La dirección que eliges se queda en tu móvil, como el resto de la ruta.
 
 ### Tiempos de llegada
 
@@ -94,7 +99,7 @@ Este sitio está alojado en GitHub Pages y se sirve a través de Cloudflare. Com
 
 ## Con quién se comparten
 
-Solo con los proveedores mencionados, para lo que se explica en cada caso: Google (Firebase Crashlytics y Analytics, Google Maps y AdMob) y, para servir este sitio, GitHub y Cloudflare. Google puede tratar los datos fuera del Espacio Económico Europeo con las garantías del Marco de Privacidad de Datos UE-EE. UU. y las cláusulas contractuales tipo de la Comisión Europea.
+Solo con los proveedores mencionados, para lo que se explica en cada caso: Google (Firebase Crashlytics y Analytics, Google Maps y AdMob), Cloudflare (para llegar al servidor de direcciones) y, para servir este sitio, GitHub y Cloudflare. Google puede tratar los datos fuera del Espacio Económico Europeo con las garantías del Marco de Privacidad de Datos UE-EE. UU. y las cláusulas contractuales tipo de la Comisión Europea.
 
 ## Tus derechos
 
