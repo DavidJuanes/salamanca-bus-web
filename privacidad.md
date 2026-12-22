@@ -5,7 +5,7 @@ ref: privacy
 permalink: /privacidad/
 title: Política de privacidad
 description: Qué datos trata la app Salamanca Bus, para qué y cómo ejercer tus derechos.
-updated: 2026-12-16
+updated: 2026-12-23
 locale: es_ES
 ---
 
@@ -44,6 +44,8 @@ Al escribir en el buscador de origen o destino, la app sugiere también calles, 
 ### Tiempos de llegada
 
 Para mostrar las próximas llegadas, la app pide al servicio de información de Salamanca de Transportes los tiempos de la parada que estás viendo. La petición solo lleva el número de la parada. Al calcular una ruta, la app pide los tiempos de varias paradas cercanas al origen y al destino, también solo con sus números: el servicio no recibe tu ubicación, tu origen ni tu destino. Como en cualquier conexión a internet, ese servidor recibe la dirección IP desde la que se hace. Ese servicio no admite conexiones cifradas, así que la petición viaja sin cifrar; no contiene datos personales.
+
+Los tiempos de las líneas metropolitanas los pide la app a un servidor nuestro (`bus-api.davidjuanes.dev`), también solo con el código de la parada; él los consulta al servicio de Buscyl de la Junta de Castilla y León, que así no recibe tu dirección IP. El servidor no guarda las peticiones ni lleva un registro de ellas, y le llegan cifradas a través de Cloudflare, que como cualquier conexión a internet ve la dirección IP desde la que se hacen y la trata por seguridad.
 
 ### Guía de viaje
 
@@ -99,7 +101,7 @@ Este sitio está alojado en GitHub Pages y se sirve a través de Cloudflare. Com
 
 ## Con quién se comparten
 
-Solo con los proveedores mencionados, para lo que se explica en cada caso: Google (Firebase Crashlytics y Analytics, Google Maps y AdMob), Cloudflare (para llegar al servidor de direcciones) y, para servir este sitio, GitHub y Cloudflare. Google puede tratar los datos fuera del Espacio Económico Europeo con las garantías del Marco de Privacidad de Datos UE-EE. UU. y las cláusulas contractuales tipo de la Comisión Europea.
+Solo con los proveedores mencionados, para lo que se explica en cada caso: Google (Firebase Crashlytics y Analytics, Google Maps y AdMob), Cloudflare (para llegar a nuestros servidores de direcciones y de tiempos) y, para servir este sitio, GitHub y Cloudflare. Google puede tratar los datos fuera del Espacio Económico Europeo con las garantías del Marco de Privacidad de Datos UE-EE. UU. y las cláusulas contractuales tipo de la Comisión Europea.
 
 ## Tus derechos
 

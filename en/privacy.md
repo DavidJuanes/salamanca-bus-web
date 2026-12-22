@@ -5,7 +5,7 @@ ref: privacy
 permalink: /en/privacy/
 title: Privacy policy
 description: What data the Salamanca Bus app handles, why, and how to exercise your rights.
-updated: 2026-12-16
+updated: 2026-12-23
 locale: en_GB
 ---
 
@@ -44,6 +44,8 @@ When you type in the origin or destination search box, the app also suggests str
 ### Arrival times
 
 To show the next arrivals, the app asks Salamanca de Transportes' information service for the times at the stop you're looking at. The request only carries the stop number. When working out a route, the app asks for the times at several stops near the origin and the destination, also with just their numbers: the service doesn't receive your location, your origin or your destination. As with any internet connection, that server receives the IP address it comes from. That service doesn't support encrypted connections, so the request travels unencrypted; it contains no personal data.
+
+The app gets the times of the metropolitan lines from a server of ours (`bus-api.davidjuanes.dev`), also with just the stop code; it asks the Junta de Castilla y León's Buscyl service for them, so Buscyl doesn't receive your IP address. The server doesn't store the requests or keep a log of them, and they reach it encrypted through Cloudflare, which, as with any internet connection, sees the IP address they come from and processes it for security.
 
 ### Trip guidance
 
@@ -99,7 +101,7 @@ This site is hosted on GitHub Pages and served through Cloudflare. Like any web 
 
 ## Who it's shared with
 
-Only with the providers above, for the purposes described: Google (Firebase Crashlytics and Analytics, Google Maps and AdMob), Cloudflare (to reach the address server) and, to serve this site, GitHub and Cloudflare. Google may process data outside the European Economic Area under the EU-US Data Privacy Framework and the European Commission's standard contractual clauses.
+Only with the providers above, for the purposes described: Google (Firebase Crashlytics and Analytics, Google Maps and AdMob), Cloudflare (to reach our address and arrival-times servers) and, to serve this site, GitHub and Cloudflare. Google may process data outside the European Economic Area under the EU-US Data Privacy Framework and the European Commission's standard contractual clauses.
 
 ## Your rights
 
